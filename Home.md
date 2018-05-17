@@ -8,3 +8,5 @@ https://weui.io/
 微信开发nuget：https://github.com/JeffreySu/WeiXinMPSDK
 
 微信网页开发：https://mp.weixin.qq.com/wiki?t=resource/res_main&id=mp1421141115
+
+本地配置测试：http://www.cnblogs.com/ylizml/p/8723587.html
